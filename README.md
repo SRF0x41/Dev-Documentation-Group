@@ -1,2 +1,4 @@
 # Dev-Documentation-Group
-Automated code documentation.
+Automated code documentation. This project is self documenting
+
+
